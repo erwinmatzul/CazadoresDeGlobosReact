@@ -1,0 +1,21 @@
+.target-globo {
+    position: relative; 
+    
+    width: 52px;
+    height: 66px;
+    border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+    cursor: pointer;
+    z-index: 5;
+    transform: none; 
+    animation: inflarGlobo 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards, balanceoFisico 3s ease-in-out infinite alternate;
+}
+
+@keyframes inflarGlobo {
+    0% { transform: scale(0); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes balanceoFisico {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(-6px) rotate(2.5deg); }
+}

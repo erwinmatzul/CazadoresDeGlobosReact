@@ -1,0 +1,53 @@
+.tarjeta-info {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 14px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+}
+
+.tarjeta-info-titulo {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 4px;
+}
+
+.tarjeta-info-valor {
+    font-size: 22px;
+    font-weight: 800;
+    color: #0f172a;
+}
+.tarjeta-info.alerta-tiempo {
+    background: #fef2f2;
+    border-color: #fca5a5;
+}
+.tarjeta-info.alerta-tiempo .tarjeta-info-valor {
+    color: #dc2626;
+    animation: pulsoAlerta 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes pulsoAlerta {
+    from { transform: scale(1); }
+    to { transform: scale(1.06); }
+}
+
+@media (max-width: 550px) {
+    .tarjeta-info {
+        padding: 10px 8px;
+        border-radius: 10px;
+    }
+    .tarjeta-info-titulo {
+        font-size: 9px;
+    }
+    .tarjeta-info-valor {
+        font-size: 16px;
+    }
+}
