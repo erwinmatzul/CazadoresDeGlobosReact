@@ -5,17 +5,27 @@ const JuegoProvider = ({ children }) => {
 
     const [estadoPantalla, setEstadoPantalla] = useState("Inicio")
     const [inputValue, setInputValue] = useState('')
-    const [estadoTiempo, setEstadoTiempo] = useState(5);
+    const [estadoTiempo, setEstadoTiempo] = useState(30);
     const [juegoIniciado, setJuegoIniciado] = useState(false);
+    const [cuadroGrid, setCuadroGrid] = useState(Array(16).fill(null))
+    const [puntaje, setPuntaje] = useState(0)
+    const [contadorPositivo, setContadorPositivo] = useState(0)
+    const [contadorNegro, setContadorNegro] = useState(0)
+    const [contadorTotal, setContadorTotal] = useState(0)
 
     const handleInput = (valor) => {
         setInputValue(valor)
     }
 
     const reiniciarJuego = () => {
-        setEstadoTiempo(5);
+        setEstadoTiempo(30);
         setJuegoIniciado(true);
         setEstadoPantalla("Juego")
+        setCuadroGrid(Array(16).fill(null))
+        setPuntaje(0)
+        setContadorPositivo(0)
+        setContadorNegro(0)
+        setContadorTotal(0)
     }
 
     useEffect(() => {
@@ -54,6 +64,16 @@ const JuegoProvider = ({ children }) => {
             juegoIniciado,
             setJuegoIniciado,
             reiniciarJuego,
+            cuadroGrid,
+            setCuadroGrid,
+            puntaje,
+            setPuntaje,
+            contadorPositivo,
+            setContadorPositivo,
+            contadorNegro,
+            setContadorNegro,
+            contadorTotal,
+            setContadorTotal,
         }}>
             {children}
         </JuegoContext.Provider>

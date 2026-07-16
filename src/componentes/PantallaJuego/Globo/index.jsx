@@ -1,11 +1,39 @@
+import { useContext } from 'react';
 import '../Globo/Globo.css';
+import { JuegoContext } from '../../../Context/JuegoContext';
 
-const Globo = ({ color, top, left }) => {
+const Globo = ({ color }) => {
+
+    const { setPuntaje,
+        setContadorPositivo,
+        setContadorNegro,
+        setContadorTotal,
+    } = useContext(JuegoContext)
+
+    const sumarValores = (color) => {
+
+        if (color == "rojo") {
+            setPuntaje(prev => prev + 1)
+            setContadorPositivo(prev => prev + 1)
+
+        } else if (color == "verde") {
+            setPuntaje(prev => prev + 2)
+            setContadorPositivo(prev => prev + 1)
+
+        } else if (color == "azul") {
+            setPuntaje(prev => prev + 5)
+            setContadorPositivo(prev => prev + 1)
+
+        } else if (color == "negro") {
+            setPuntaje(prev => prev - 3)
+            setContadorNegro(prev => prev + 1)
+        }
+        setContadorTotal(prev => prev + 1)
+    }
+
     return (
-        <div 
-            className={`target-globo ${color}`}
-            style={{ top: top, left: left }}
-        >
+        <div onClick={() => sumarValores(color)}
+            className={`target-globo ${color}`}>
             <div className="pop-brillo"></div>
             <div className="pop-nudo"></div>
             <div className="pop-hilo"></div>
@@ -13,4 +41,4 @@ const Globo = ({ color, top, left }) => {
     );
 };
 
-export {Globo};
+export { Globo };
