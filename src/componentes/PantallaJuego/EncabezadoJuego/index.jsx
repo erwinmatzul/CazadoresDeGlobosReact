@@ -5,12 +5,12 @@ import { JuegoContext } from '../../../Context/JuegoContext';
 
 
 const EncabezadoJuego = () => {
-    const { inputValue } = useContext(JuegoContext)
-
+    const { inputValue, estadoTiempo } = useContext(JuegoContext)
+    
     return (
         <header className="encabezado-juego">
             <TarjetaInformacion titulo="👤 Jugador" valor={inputValue} />
-            <TarjetaInformacion titulo="⏱️ Tiempo" valor="25s" destacar={false} />
+            <TarjetaInformacion titulo="⏱️ Tiempo" valor={estadoTiempo} />
             <TarjetaInformacion titulo="🎈 Puntaje" valor="0" />
         </header>
     );

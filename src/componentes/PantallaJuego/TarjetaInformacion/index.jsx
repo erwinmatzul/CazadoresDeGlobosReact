@@ -1,6 +1,7 @@
 import '../TarjetaInformacion/TarjetaInformacion.css';
 
 const TarjetaInformacion = ({ titulo, valor, destacar }) => {
+
     return (
         <div className={`tarjeta-info ${destacar ? 'alerta-tiempo' : ''}`}>
             <span className="tarjeta-info-titulo">{titulo}</span>
@@ -9,4 +10,4 @@ const TarjetaInformacion = ({ titulo, valor, destacar }) => {
     );
 };
 
-export {TarjetaInformacion};
+export { TarjetaInformacion };

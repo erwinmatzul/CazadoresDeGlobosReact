@@ -1,0 +1,158 @@
+.pantalla-final {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #7dd3fc 0%, #bae6fd 60%, #e0f2fe 100%) !important;
+  padding: 24px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.contenedor-final {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 24px; 
+  display: flex;
+  flex-direction: column;
+  gap: 16px; 
+  box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.15);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.final-header h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 4px 0;
+  letter-spacing: -0.5px;
+}
+
+.badge-completado {
+  background-color: #f1f5f9;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.sub-usuario {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.sub-usuario span {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.caja-puntaje-final {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.label-puntaje {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+}
+
+.valor-puntaje {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #0284c7;
+  display: block;
+  line-height: 1;
+  margin-top: 4px;
+}
+
+.mensaje-evaluacion-final {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0369a1;
+  background-color: #f0f9ff;
+  border: 1px solid #bae6fd;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.tabla-metricas {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-metrica {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  background-color: #f8fafc;
+  border-radius: 10px;
+  border: 1px solid #f1f5f9;
+}
+
+.nombre-metrica {
+  color: #475569;
+  font-weight: 500;
+}
+
+.cuenta-metrica {
+  font-weight: 700;
+}
+
+.color-neutro { color: #0f172a; }
+.color-exito { color: #16a34a; }
+.color-error { color: #dc2626; }
+
+.boton-reiniciar-juego {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 4px;
+  transition: background-color 0.1s ease;
+}
+
+.boton-reiniciar-juego:hover {
+  background-color: #0369a1;
+}
+
+.boton-reiniciar-juego:active {
+  transform: scale(0.99);
+}
+
+@keyframes aparecerSuave {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: aparecerSuave 0.2s ease-out forwards;
+}

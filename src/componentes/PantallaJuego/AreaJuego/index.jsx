@@ -2,8 +2,17 @@ import './AreaJuego.css';
 import { Globo } from '../Globo';
 
 const AreaJuego = () => {
- 
-    const cuadrosMapeados = Array.from({ length: 9 }, (_, index) => index);
+
+    const cuadrosMapeados = Array(16).fill(null)
+/*
+    const globosData = [
+        { color: 'rojo', valor: 1, tipo: 'positivo' },
+        { color: 'verde', valor: 2, tipo: 'positivo' },
+        { color: 'azul', valor: 5, tipo: 'positivo' },
+        { color: 'negro', valor: -3, tipo: 'negativo' }
+    ];
+
+*/
 
     return (
         <section className="area-juego-lienzo">
@@ -11,11 +20,7 @@ const AreaJuego = () => {
             {cuadrosMapeados.map((idCuadro) => {
                 return (
                     <div key={idCuadro} className="celda-juego">
-                       
-                        {idCuadro === 1 && <Globo color="rojo" />}
-                        {idCuadro === 3 && <Globo color="verde" />}
-                        {idCuadro === 4 && <Globo color="azul" />}
-                        {idCuadro === 7 && <Globo color="negro" />}
+
                     </div>
                 );
             })}
@@ -23,4 +28,4 @@ const AreaJuego = () => {
         </section>
     );
 }
-    export { AreaJuego };
+export { AreaJuego };

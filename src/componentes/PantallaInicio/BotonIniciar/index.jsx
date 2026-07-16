@@ -3,14 +3,14 @@ import { JuegoContext } from "../../../Context/JuegoContext";
 import "../BotonIniciar/BotonIniciar.css";
 
 const BotonIniciar = () => {
-    const { setEstadoPantalla, inputValue, setInputValue } = useContext(JuegoContext)
+    const { setEstadoPantalla, inputValue, setInputValue, setJuegoIniciado } = useContext(JuegoContext)
 
     const validarInput = () => {
-    
+
         if (inputValue.trim() != '') {
             setEstadoPantalla('Juego')
-        
-        }else{
+            setJuegoIniciado(true)
+        } else {
             alert("Ingrese su nombre")
             setInputValue('')
         }

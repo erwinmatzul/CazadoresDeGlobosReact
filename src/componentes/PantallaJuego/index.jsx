@@ -12,5 +12,4 @@ function PantallaJuego() {
         </main>
     );
 }
-
 export {PantallaJuego};
