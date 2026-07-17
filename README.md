@@ -90,4 +90,4 @@ A continuación se muestran las distintas interfaces que componen el ciclo de vi
 ![Pantalla de Resultados](./capturas/pantalla_final.png)
 
 
-5. **Probar el juego:** Abre tu navegador e ingresa a la dirección local que te aparezca en la terminal (por lo general es http://localhost:5173/).
+5. **Probar el juego:** Abre tu navegador e ingresa a la dirección (https://erwinmatzul.github.io/CazadoresDeGlobosReact/).
