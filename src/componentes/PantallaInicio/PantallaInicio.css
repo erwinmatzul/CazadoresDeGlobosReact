@@ -61,6 +61,9 @@ body,
 .nube-vectorial.posicion-2 { top: 18%; right: 10%; transform: scale(1.4); }
 .nube-vectorial.posicion-3 { bottom: 15%; left: 12%; transform: scale(1); }
 .nube-vectorial.posicion-4 { bottom: 22%; right: 8%; transform: scale(1.1); }
+.nube-vectorial.posicion-5 { bottom: 40%; right: 25%; transform: scale(1.8); }
+.nube-vectorial.posicion-6 { bottom: 60%; left: 20%; transform: scale(1.8); }
+
 
 .contenedor-inicio {
   position: relative;

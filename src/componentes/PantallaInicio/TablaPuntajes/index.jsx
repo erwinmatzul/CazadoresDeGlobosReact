@@ -5,7 +5,7 @@ const TablaPuntajes = () => {
         <section className="tabla-puntajes">
 
             <h2 className="titulo-tabla">
-                🎈 Valor de los Globos
+                Valor de los Globos
             </h2>
 
             <table>

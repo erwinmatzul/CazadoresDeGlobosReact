@@ -39,15 +39,15 @@ const PantallaFinal = () => {
                 
                 <section className="tabla-metricas">
                     <div className="item-metrica">
-                        <span className="nombre-metrica">💥 Total explotados</span>
+                        <span className="nombre-metrica">Total explotados</span>
                         <span className="cuenta-metrica color-neutro">{contadorTotal}</span>
                     </div>
                     <div className="item-metrica">
-                        <span className="nombre-metrica">🎈 Globos positivos</span>
+                        <span className="nombre-metrica">Globos positivos</span>
                         <span className="cuenta-metrica color-exito">{contadorPositivo}</span>
                     </div>
                     <div className="item-metrica">
-                        <span className="nombre-metrica">⚫ Globos negros</span>
+                        <span className="nombre-metrica">Globos negros</span>
                         <span className="cuenta-metrica color-error">{contadorNegro}</span>
                     </div>
                 </section>

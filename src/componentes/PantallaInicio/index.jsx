@@ -12,8 +12,9 @@ function PantallaInicio() {
             <div className="nube-vectorial posicion-2"></div>
             <div className="nube-vectorial posicion-3"></div>
             <div className="nube-vectorial posicion-4"></div>
+            <div className="nube-vectorial posicion-5"></div>
+            <div className="nube-vectorial posicion-6"></div>
 
-            {/* tarjeta de login central*/}
             <div className="contenedor-inicio">
                 <h1>🎈 Explota los Globos</h1>
                 <FormularioJugador />

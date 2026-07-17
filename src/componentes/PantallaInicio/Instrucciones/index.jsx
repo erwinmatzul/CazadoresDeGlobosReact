@@ -5,7 +5,7 @@ const Instrucciones = () => {
         <section className="instrucciones">
 
             <h2 className="titulo-instrucciones">
-                📜 Instrucciones
+                Instrucciones
             </h2>
 
             <ul className="lista-instrucciones">

@@ -1,12 +1,10 @@
 import './AreaJuego.css';
 import { Globo } from '../Globo';
-import { useContext, useEffect } from 'react';
-import { JuegoContext } from '../../../Context/JuegoContext';
+import {useJuegoGlobos} from '../AreaJuego/Hooks/useJuegoGlobos.jsx'
 
 const AreaJuego = () => {
 
-    const { cuadroGrid} = useContext(JuegoContext)
-
+  const {cuadroGrid, generarNuevoGlobo} = useJuegoGlobos()
 
     return (
         <section className="area-juego-lienzo">
@@ -15,7 +13,7 @@ const AreaJuego = () => {
                 return (
                     <div key={index} className="celda-juego">
                         {
-                            valor && <Globo color={valor.color} index={index}/>
+                            valor && <Globo color={valor.color} index={index} generarNuevoGlobo={generarNuevoGlobo} />
                         }
                     </div>
                 );
